@@ -1,0 +1,11 @@
+{
+  "$schema": "https://developer.microsoft.com/json-schemas/fabric/gitIntegration/platformProperties/2.0.0/schema.json",
+  "metadata": {
+    "type": "SemanticModel",
+    "displayName": "bi-personal"
+  },
+  "config": {
+    "version": "2.0",
+    "logicalId": "17cee60c-0bc6-4aec-89dd-c1b6c4cb8d97"
+  }
+}
